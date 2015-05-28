@@ -32,3 +32,6 @@ https://build.particle.io/signup
 
 
 Información sobre tu Core: http://docs.particle.io/core/
+
+Guía de programación de Spark https://spark.apache.org/docs/latest/programming-guide.html
+
