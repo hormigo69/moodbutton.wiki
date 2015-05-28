@@ -51,4 +51,4 @@ Podemos monitorizar una variable:
 > This Trigger fires when a value on your Spark device changes to something interesting. Include spark.variable in your Spark code.
 
 Pero para eso hay que definirla primero. 
-Tarea: leer cómo definir una variable en spark, definirla y probar la receta que lance una notificación cuando la variable cambie.
+Tarea: leer cómo definir una variable en spark, definirla y probar la receta que lance una notificación cuando la variable cambie. Hay documentación sobre esto en [http://docs.particle.io/core/ifttt/](http://docs.particle.io/core/ifttt/)
