@@ -17,4 +17,22 @@ Para probar las llamadas uso una extensión de chrome, en este caso Rest Console
 Buscar una integración entre [If This Then That](http://ifttt.com/) o su app Do Button para poder encender y apagar el conmutador desde el móvil.
 Para esto necesito algo que pueda enlazar con estas aplicaciones y mande la llamada post. [Este chico](https://www.marcus-povey.co.uk/2012/11/07/using-webhooks-with-ifttt-com/) parece que cuenta cómo.
 
+**Update**. Funciona perfectamente. Pegando la llamada al api de Spark directamente en el body del supuesto post de wordpress llega al Core y lo interpreta. No acabo de entender por qué, según la documentación lo que manda lleva muchos más parámetros:
+> The following information is passed along by the webhook in the raw body of the post request in json encoded format.
+
+>     {
+>   "user" : "username specified in ifttt",
+>   "password" : "password specified in ifttt",
+>   "title" : "title generated for the recipe in ifttt",
+>   "categories" : ["array","of","categories","passed"]
+>     }
+
+
 La segunda parte sería conseguir capturar la respuesta y mandar notificaciones al móvil a través de Pushbullet o similar.
+Investigar si puedo usar el mismo servicio:
+> To get the data from the POST request, you can use any of the following:
+
+> `    $data = json_decode(file_get_contents('php://input')); //php`
+>     `data = JSON.parse(request.body.read) #ruby-sinatra`
+
+Dos nuevas posibilidades: montar el código del "falso wordpress" en mi servidor, y validar el usuario y la contraseña que envío para asegurarme de que soy yo quién hace la petición.
