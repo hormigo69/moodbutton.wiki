@@ -43,3 +43,12 @@ Investigar si puedo usar el mismo servicio:
 Dos nuevas posibilidades: montar el código del "falso wordpress" en mi servidor, y validar el usuario y la contraseña que envío para asegurarme de que soy yo quién hace la petición.
 
 **Update 2** parece que he hecho el listo y sí que hay conectores para spark desde IFTT. Revisar y ver qué se puede hacer
+
+Notificación del Spark
+IFTTT permite conexiones con el Spark. En un primer vistazo parece que la forma más útil de lanzar una notificación es a través de una receta con Spark - Pushbullet. 
+Podemos monitorizar una variable:
+> Monitor a variable
+> This Trigger fires when a value on your Spark device changes to something interesting. Include spark.variable in your Spark code.
+
+Pero para eso hay que definirla primero. 
+Tarea: leer cómo definir una variable en spark, definirla y probar la receta que lance una notificación cuando la variable cambie.
