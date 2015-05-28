@@ -21,10 +21,15 @@ Para esto necesito algo que pueda enlazar con estas aplicaciones y mande la llam
 > The following information is passed along by the webhook in the raw body of the post request in json encoded format.
 
 >     {
+
 >    "user" : "username specified in ifttt",
+
 >    "password" : "password specified in ifttt",
+
 >    "title" : "title generated for the recipe in ifttt",
+
 >    "categories" : ["array","of","categories","passed"]
+
 >      }
 
 
