@@ -20,12 +20,12 @@ Para esto necesito algo que pueda enlazar con estas aplicaciones y mande la llam
 **Update**. Funciona perfectamente. Pegando la llamada al api de Spark directamente en el body del supuesto post de wordpress llega al Core y lo interpreta. No acabo de entender por qué, según la documentación lo que manda lleva muchos más parámetros:
 > The following information is passed along by the webhook in the raw body of the post request in json encoded format.
 
-`     {
-   "user" : "username specified in ifttt",
-   "password" : "password specified in ifttt",
-   "title" : "title generated for the recipe in ifttt",
-   "categories" : ["array","of","categories","passed"]
-     }`
+>     {
+>    "user" : "username specified in ifttt",
+>    "password" : "password specified in ifttt",
+>    "title" : "title generated for the recipe in ifttt",
+>    "categories" : ["array","of","categories","passed"]
+>      }
 
 
 La segunda parte sería conseguir capturar la respuesta y mandar notificaciones al móvil a través de Pushbullet o similar.
