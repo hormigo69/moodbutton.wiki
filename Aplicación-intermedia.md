@@ -42,7 +42,8 @@ Investigar si puedo usar el mismo servicio:
 
 Dos nuevas posibilidades: montar el código del "falso wordpress" en mi servidor, y validar el usuario y la contraseña que envío para asegurarme de que soy yo quién hace la petición.
 
-**Update 2** parece que he hecho el listo y sí que hay conectores para spark desde IFTT. Revisar y ver qué se puede hacer
+**Update 2** parece que he hecho el listo y sí que hay conectores para spark desde IFTT. Revisar y ver qué se puede hacer. 
+4/6 funciona bien y es muy sencillo integrar llamadas de IFTTT o Do Button con las funciones definidas een el código en el Spark
 
 Notificación del Spark
 IFTTT permite conexiones con el Spark. En un primer vistazo parece que la forma más útil de lanzar una notificación es a través de una receta con Spark - Pushbullet. 
