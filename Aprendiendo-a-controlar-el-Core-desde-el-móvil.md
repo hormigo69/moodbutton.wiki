@@ -1,5 +1,3 @@
-Voy apuntando aquí cosas sueltas para luego ir creando las páginas del wiki
-
 Primero me estoy basando el la programación del [Taller de cacharrismo para Familias](https://github.com/eltallerdiminuto/cacharrismo_para_familias) de Arnauti, o El Taller Diminuto.
 
 Voy a usar el conmutador que hicimos en el taller para jugar un poco y aprender cómo controlar el Particle en remoto.
