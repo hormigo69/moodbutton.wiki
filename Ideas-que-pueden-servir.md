@@ -1,0 +1,1 @@
+@kokuma me manda un enlace de un tipo que hace un control de estado de ánimo desde SMS y lo analiza con Google Spreadsheet y una receta de IFTTT http://www.itsleesimpson.com/lab/2015/6/1/sms-powered-mood-tracking-app
